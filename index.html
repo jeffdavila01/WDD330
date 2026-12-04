@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TrailGear | Outdoor Equipment &amp; Adventure Shop</title>
+    <link rel="stylesheet" href="/src/css/style.css" />
+    <script type="module" src="/src/js/main.js"></script>
+  </head>
+  <body>
+    <div id="main-header"></div>
+
+    <main class="container">
+      <section class="hero-card">
+        <div class="hero-copy">
+          <span class="hero-eyebrow">BUILT FOR THE TRAIL</span>
+          <h1>Gear Up for the Next Summit</h1>
+          <p>Explore durable packs, trail footwear, field watches, and polarized eyewear ready for any elevation.</p>
+          <a href="#catalog-section" class="btn-primary">Shop All Gear</a>
+        </div>
+        <aside id="weather-box" class="weather-preview" aria-live="polite">
+          <h2>Trail Conditions</h2>
+          <p class="muted">Weather widget connects in Week 6.</p>
+        </aside>
+      </section>
+
+      <section id="catalog-section" class="catalog-layout">
+        <aside class="filter-sidebar" aria-label="Filter products">
+          <div class="filter-header">
+            <h2>Categories</h2>
+            <button type="button" id="clear-filters" class="link-btn">Reset</button>
+          </div>
+          <div id="category-filters" class="filter-list"></div>
+        </aside>
+
+        <div class="catalog-main">
+          <div class="catalog-toolbar">
+            <span id="results-count" class="results-count">Loading gear...</span>
+            <label class="sort-label">
+              Sort by:
+              <select id="sort-select">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating-desc">Highest Rated</option>
+              </select>
+            </label>
+          </div>
+
+          <div id="product-grid" class="product-grid" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="main-footer"></div>
+  </body>
+</html>
