@@ -6,13 +6,13 @@ function productCardTemplate(product) {
   return `
     <article class="product-card">
       ${hasDiscount ? `<span class="discount-badge">-${Math.round(product.discountPercentage)}%</span>` : ''}
-      <a href="/src/product/index.html?id=${product.id}" class="card-media">
+      <a href="/WDD330/src/product/index.html?id=${product.id}" class="card-media">
         <img src="${product.thumbnail}" alt="${product.title}" loading="lazy" />
       </a>
       <div class="card-body">
         <p class="card-category">${product.brand || product.category}</p>
         <h3 class="card-title">
-          <a href="/src/product/index.html?id=${product.id}">${product.title}</a>
+          <a href="/WDD330/src/product/index.html?id=${product.id}">${product.title}</a>
         </h3>
         <div class="card-meta">
           <span class="card-price">$${Number(product.price).toFixed(2)}</span>

@@ -1,4 +1,4 @@
-﻿export function qs(selector, parent = document) { return parent.querySelector(selector); }
+export function qs(selector, parent = document) { return parent.querySelector(selector); }
 export function getLocalStorage(key) { const data = localStorage.getItem(key); return data ? JSON.parse(data) : null; }
 export function setLocalStorage(key, data) { localStorage.setItem(key, JSON.stringify(data)); }
 export function getParam(param) { return new URLSearchParams(window.location.search).get(param); }
@@ -21,6 +21,6 @@ export function updateCartBadge() {
 export async function loadHeaderFooter() {
   const headerEl = qs('#main-header');
   const footerEl = qs('#main-footer');
-  if (headerEl) { headerEl.innerHTML = await loadTemplate('/src/partials/header.html'); updateCartBadge(); }
-  if (footerEl) { footerEl.innerHTML = await loadTemplate('/src/partials/footer.html'); }
+  if (headerEl) { headerEl.innerHTML = await loadTemplate('/WDD330/src/partials/header.html'); updateCartBadge(); }
+  if (footerEl) { footerEl.innerHTML = await loadTemplate('/WDD330/src/partials/footer.html'); }
 }

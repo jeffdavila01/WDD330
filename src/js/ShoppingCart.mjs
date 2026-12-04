@@ -45,7 +45,7 @@ export default class ShoppingCart {
         <article class="cart-item" data-id="${item.id}">
           <img src="${item.thumbnail}" alt="${item.title}" />
           <div class="cart-item-info">
-            <h3><a href="/src/product/index.html?id=${item.id}">${item.title}</a></h3>
+            <h3><a href="/WDD330/src/product/index.html?id=${item.id}">${item.title}</a></h3>
             <p class="card-price">$${Number(item.price).toFixed(2)} each</p>
           </div>
           <div class="cart-qty-controls">
@@ -70,7 +70,7 @@ export default class ShoppingCart {
         <div class="summary-row"><span>Shipping ${subtotal >= 100 ? '(Free $100+)' : ''}</span><span>$${shipping.toFixed(2)}</span></div>
         <div class="summary-row"><span>Estimated Tax (6%)</span><span>$${tax.toFixed(2)}</span></div>
         <div class="summary-row summary-total"><span>Total</span><span>$${total.toFixed(2)}</span></div>
-        <a href="/src/checkout/index.html" class="btn-primary" style="width:100%;text-align:center;margin-top:1rem;">Proceed to Checkout</a>
+        <a href="/WDD330/src/checkout/index.html" class="btn-primary" style="width:100%;text-align:center;margin-top:1rem;">Proceed to Checkout</a>
       </aside>
     `;
   }
